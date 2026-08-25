@@ -14,6 +14,9 @@
 
 在物联网（IoT）设备的批量部署与运维过程中，工程师经常需要根据 SIM 卡的 **ICCID** 快速确认卡片的归属地、制卡商、生产批次等信息。ICCID 是一串 20 位的数字编码，肉眼难以直接读懂，手动对照编码表既低效又容易出错。
 
+<img width="435" height="401" alt="image" src="https://github.com/user-attachments/assets/a0c4f57d-63d8-4e25-8ab9-8f25e218fab7" />
+
+
 本项目提供一套简洁的 ICCID 解析逻辑，输入 20 位 ICCID，即可自动解析出：
 
 | 字段 | 说明 |
@@ -111,10 +114,11 @@ iccid-parser/
 - **卡归属校验**：区分移动/联通/电信物联网卡，避免混卡
 - **小程序 / Web 工具**：为一线运维提供即查即用的 ICCID 查询能力
 
+
 ## 许可证
 
 本项目基于 [MIT License](LICENSE) 开源。
 
 ## 作者
 
-- GitHub: [@你的用户名](https://github.com/你的用户名)
+- GitHub: https://github.com/liuxueyuan-dev
